@@ -2,11 +2,24 @@ import {
   ArrowRight, Bot, Check, CircleGauge, Clock3, Eye, Megaphone,
   MessageSquareText, Search, Sparkles, Target, Workflow,
 } from "lucide-react";
+import type { Metadata } from "next";
 import { ConsultationCta } from "@/components/consultation-cta";
 import { FocusCardGroup } from "@/components/focus-card-group";
 import { ProfileVisual } from "@/components/profile-visual";
 import { siteConfig } from "@/config/site";
 import { T } from "@/components/language-provider";
+
+const homepageTitle = "AI Digital Marketing Expert in Nepal | Rohan Pathak";
+const homepageDescription = "Grow your business with Rohan Pathak, a digital marketing expert in Nepal. Get more leads and sales through Meta Ads, social media, funnels and automation.";
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://www.rohan-pathak.com.np"),
+  title: { absolute: homepageTitle },
+  description: homepageDescription,
+  alternates: { canonical: "/" },
+  openGraph: { title: homepageTitle, description: homepageDescription, url: "/" },
+  twitter: { title: homepageTitle, description: homepageDescription },
+};
 
 const challenges = [
   [Target, "home.challenge.1"], [Eye, "home.challenge.2"], [Megaphone, "home.challenge.3"],
