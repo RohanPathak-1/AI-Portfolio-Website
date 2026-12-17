@@ -5,6 +5,8 @@ import { SiteHeader } from "@/components/site-header";
 import { MotionController } from "@/components/motion-controller";
 import { LanguageProvider, T } from "@/components/language-provider";
 import { ScrollProgress } from "@/components/scroll-progress";
+import { AnalyticsConsent } from "@/components/analytics-consent";
+import { Suspense } from "react";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
 
@@ -49,6 +51,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <SiteHeader />
           <main id="main-content">{children}</main>
           <SiteFooter />
+          <Suspense fallback={null}><AnalyticsConsent /></Suspense>
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
         </LanguageProvider>
       </body>

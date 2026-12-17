@@ -271,3 +271,4 @@ html.motion-ready [data-photo-reveal].is-visible { opacity: 1; transform: transl
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (max-width:980px){.blog-card.featured{grid-template-columns:1fr}}
 .form-status.activation{color:#744c00;background:#fff7df}
+ .analytics-consent{position:fixed;z-index:1000;right:1rem;bottom:1rem;max-width:420px;padding:1rem 1.2rem;border:1px solid #cbd9e2;border-radius:14px;background:#fff;box-shadow:0 15px 40px rgba(7,26,47,.16);color:#071a2f}.analytics-consent p{margin:0 0 .8rem;font-size:.85rem;line-height:1.5}.analytics-consent div{display:flex;gap:.6rem;flex-wrap:wrap}.analytics-consent button{padding:.55rem .8rem;border:1px solid #0b72c9;border-radius:8px;background:#fff;color:#075798;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer}.analytics-consent button:last-child{background:#0b72c9;color:#fff}.analytics-consent button:focus-visible{outline:3px solid #29c9d8;outline-offset:2px}
