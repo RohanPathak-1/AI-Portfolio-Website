@@ -8,8 +8,8 @@ import { siteConfig } from "@/config/site";
 import { T } from "@/components/language-provider";
 
 export const metadata: Metadata = {
-  title: "About Me",
-  description: "Meet Rohan Pathak, an AI Marketing Expert helping small and medium-sized businesses grow with smarter digital marketing.",
+  title: "About Rohan Pathak | AI Marketing Consultant",
+  description: "Learn about Rohan Pathak’s mission and practical approach to helping small and medium-sized businesses grow with digital marketing and AI.",
   alternates: { canonical: "/about" },
 };
 

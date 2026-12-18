@@ -19,6 +19,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "how-small-businesses-can-use-ai-for-digital-marketing",
     title: "How Small Businesses Can Use AI to Improve Their Digital Marketing",
+    seoTitle: "AI Tools for Small Business Marketing | Practical Guide",
     metaDescription: "A practical guide to using AI for research, content planning, customer communication, and smarter marketing decisions.",
     excerpt: "Practical ways to use AI for better planning, clearer content, and more consistent marketing—without losing the human touch.",
     category: "AI Marketing", publishedAt: "2026-09-18", readingTime: "7 min read", author: "Rohan Pathak",
@@ -50,6 +51,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "seven-digital-marketing-strategies-for-more-leads",
     title: "7 Digital Marketing Strategies to Help Small Businesses Generate More Leads",
+    seoTitle: "Lead Generation Strategies for Small Businesses | 7 Ideas",
     metaDescription: "Seven practical digital marketing strategies small businesses can use to create clearer, more reliable lead-generation opportunities.",
     excerpt: "Seven focused strategies for turning online attention into more relevant business conversations.",
     category: "Lead Generation", publishedAt: "2026-09-03", readingTime: "8 min read", author: "Rohan Pathak",
@@ -83,6 +85,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "what-is-ai-powered-marketing",
     title: "What Is AI-Powered Marketing? A Practical Guide for Business Owners",
+    seoTitle: "What Is AI-Powered Marketing? | A Practical Guide",
     metaDescription: "Understand AI-powered marketing in plain language, including practical uses, limitations, and a responsible way to get started.",
     excerpt: "A plain-language explanation of where AI fits into modern marketing—and where human judgment still matters most.",
     category: "Digital Marketing", publishedAt: "2026-08-19", readingTime: "6 min read", author: "Rohan Pathak",

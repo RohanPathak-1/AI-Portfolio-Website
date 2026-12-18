@@ -6,8 +6,8 @@ import { T } from "@/components/language-provider";
 import { InnerPageHeroVisual } from "@/components/inner-page-hero-visual";
 
 export const metadata: Metadata = {
-  title: "AI-Powered Digital Marketing Services",
-  description: "Practical AI-powered marketing strategy, SEO, social media, paid advertising, content marketing, and automation for growing businesses.",
+  title: "Digital Marketing Services for Growing Businesses",
+  description: "Explore Rohan Pathak’s digital marketing services: AI strategy, SEO, social media, paid advertising, content marketing and automation.",
   alternates: { canonical: "/services" },
 };
 

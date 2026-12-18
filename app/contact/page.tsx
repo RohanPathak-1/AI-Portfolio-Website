@@ -7,8 +7,8 @@ import { T } from "@/components/language-provider";
 import { InnerPageHeroVisual } from "@/components/inner-page-hero-visual";
 
 export const metadata: Metadata = {
-  title: "Contact & Free Consultation",
-  description: "Book a free consultation to identify marketing opportunities and receive a customized Digital Marketing Plan for your business.",
+  title: "Contact Rohan Pathak | Free Marketing Consultation",
+  description: "Contact Rohan Pathak to discuss your business goals and book a free marketing consultation for a practical, customized digital marketing plan.",
   alternates: { canonical: "/contact" },
 };
 

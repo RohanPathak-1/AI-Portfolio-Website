@@ -10,7 +10,7 @@ export const siteConfig = {
   email: "YOUR_EMAIL_ADDRESS",
   phone: "YOUR_PHONE_NUMBER",
   location: "YOUR_LOCATION",
-  websiteUrl: "https://rohan-ai-marketing.richcove8.chatgpt.site",
+  websiteUrl: "https://www.rohan-pathak.com.np",
   bookingUrl: "/contact#book",
   profileImage: "",
   socials: {

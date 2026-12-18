@@ -7,8 +7,8 @@ import { T } from "@/components/language-provider";
 import { InnerPageHeroVisual } from "@/components/inner-page-hero-visual";
 
 export const metadata: Metadata = {
-  title: "AI Marketing Tips & Business Growth Strategies",
-  description: "Simple, practical advice for attracting customers, improving digital marketing, and growing your business using AI.",
+  title: "Digital Marketing Guides for Small Businesses",
+  description: "Read practical digital marketing guides for small businesses on AI tools, lead generation and online growth from Rohan Pathak.",
   alternates: { canonical: "/blog" },
 };
 

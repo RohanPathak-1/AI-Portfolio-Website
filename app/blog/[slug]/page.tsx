@@ -14,7 +14,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getBlogPost(slug);
   if (!post) return {};
   return {
-    metadataBase: post.englishOnly ? new URL("https://www.rohan-pathak.com.np") : undefined,
     title: post.seoTitle ? { absolute: post.seoTitle } : post.title,
     description: post.metaDescription,
     alternates: { canonical: `/blog/${post.slug}` },
