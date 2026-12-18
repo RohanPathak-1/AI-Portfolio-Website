@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { notFound } from "next/navigation";
 import { BlogArticle } from "@/components/blog-article";
 import { blogPosts, getBlogPost } from "@/lib/blog";
@@ -12,10 +14,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getBlogPost(slug);
   if (!post) return {};
   return {
-    title: post.title,
+    metadataBase: post.englishOnly ? new URL("https://www.rohan-pathak.com.np") : undefined,
+    title: post.seoTitle ? { absolute: post.seoTitle } : post.title,
     description: post.metaDescription,
     alternates: { canonical: `/blog/${post.slug}` },
-    openGraph: { type: "article", title: post.title, description: post.metaDescription, publishedTime: post.publishedAt, authors: [post.author], images: [post.image.src] },
+    openGraph: { type: "article", title: post.seoTitle ?? post.title, description: post.metaDescription, publishedTime: post.publishedAt, authors: [post.author], images: [post.image.src] },
   };
 }
 
@@ -24,5 +27,6 @@ export default async function BlogArticlePage({ params }: Props) {
   const post = getBlogPost(slug);
   if (!post) notFound();
   const related = blogPosts.filter((item) => item.slug !== post.slug).slice(0, 2);
-  return <BlogArticle post={post} related={related} />;
+  const longform = post.englishOnly ? await readFile(path.join(process.cwd(), "content", `${post.slug}.md`), "utf8") : undefined;
+  return <BlogArticle post={post} related={related} longform={longform} />;
 }

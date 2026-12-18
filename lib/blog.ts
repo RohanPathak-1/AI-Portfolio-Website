@@ -1,9 +1,21 @@
 export type BlogSection = { heading: string; paragraphs?: string[]; bullets?: string[] };
 export type BlogContent = { title: string; metaDescription: string; excerpt: string; readingTime: string; author: string; intro: string[]; sections: BlogSection[] };
-export type BlogPost = BlogContent & { slug: string; category: string; publishedAt: string; image: { src: string; alt: { en: string; ne: string } }; ne: BlogContent };
+export type BlogPost = BlogContent & { slug: string; category: string; publishedAt: string; image: { src: string; alt: { en: string; ne: string }; width?: number; height?: number }; ne: BlogContent; seoTitle?: string; englishOnly?: boolean };
 export type LocalizedBlogPost = Omit<BlogPost, "ne">;
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "digital-marketing-for-small-businesses-in-nepal",
+    title: "Digital Marketing for Small Businesses in Nepal: A Complete 2027 Growth Guide",
+    seoTitle: "Digital Marketing for Small Businesses in Nepal | 2027 Guide",
+    metaDescription: "A practical 2027 guide to digital marketing for small businesses in Nepal. Learn SEO, Meta Ads, lead generation, AI, and a clear 30-day growth plan.",
+    excerpt: "A practical guide to building online visibility, leads and sales with a digital foundation, Meta Ads, AI and a 30-day plan.",
+    category: "Digital Marketing", publishedAt: "2026-12-18", readingTime: "18 min read", author: "Rohan Pathak",
+    image: { src: "/images/blog/digital-marketing-small-businesses-nepal.webp", alt: { en: "Digital marketing tools and website analytics in a small business in Nepal.", ne: "Digital marketing tools and website analytics in a small business in Nepal." }, width: 1672, height: 941 },
+    englishOnly: true,
+    intro: [], sections: [],
+    ne: { title: "Digital Marketing for Small Businesses in Nepal: A Complete 2027 Growth Guide", metaDescription: "A practical 2027 guide to digital marketing for small businesses in Nepal. Learn SEO, Meta Ads, lead generation, AI, and a clear 30-day growth plan.", excerpt: "A practical guide to building online visibility, leads and sales with a digital foundation, Meta Ads, AI and a 30-day plan.", readingTime: "18 min read", author: "Rohan Pathak", intro: [], sections: [] },
+  },
   {
     slug: "how-small-businesses-can-use-ai-for-digital-marketing",
     title: "How Small Businesses Can Use AI to Improve Their Digital Marketing",
